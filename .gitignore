@@ -1,0 +1,20 @@
+# Windows reserved device
+nul
+
+# Node / Next.js
+node_modules/
+.next/
+
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+
+# AI / Claude history (local only)
+history/
